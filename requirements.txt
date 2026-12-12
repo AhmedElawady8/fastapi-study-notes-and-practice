@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+pydantic
+jupyterlab
+ipykernel
+httpx
